@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-image: url("imge.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    text-align: center;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+pre {
+    color: rgba(255, 0, 0, 0.694);
+    font-style: italic;
+    padding: 0 10px;
+}
+
+nav {
+    background: rgb(0, 0, 0);
+    color: white;
+    padding: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+nav li {
+    margin: 5px 15px;
+}
+
+nav a {
+    color: white;
+    padding: 5px 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #ff0000bc;
+    border-radius: 5px;
+}
+
+main {
+    padding: 20px 10px;
+    font-size: 19px;
+}
+
+.table-container {
+    overflow-x: auto;
+    margin-top: 40px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 400px;
+}
+
+th,
+td {
+    border: #ff0000db 3px solid;
+    padding: 10px;
+    text-align: center;
+    color: #0000ffab;
+    border-style: double;
+}
+
+th {
+    background: rgb(255, 0, 0);
+    color: white;
+}
+
+form {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 20px;
+}
+
+input,
+textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 12px;
+    margin: 10px 0;
+    background-color: rgb(246, 246, 222);
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 12px 30px;
+    background: rgb(47, 0, 255);
+    color: beige;
+    border: none;
+    cursor: pointer;
+    width: fit-content;
+}
+
+button:hover {
+    background: #ff2a00;
+}
+
+footer>p {
+    text-align: center;
+    background: rgb(245, 0, 0);
+    padding: 20px;
+    color: white;
+    margin-top: 50px;
+    font-style: italic;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        padding: 0;
+    }
+
+    nav li {
+        margin: 5px;
+    }
+
+    main {
+        font-size: 17px;
+    }
+}
